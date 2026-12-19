@@ -10,12 +10,12 @@ export default function AboutPage() {
       <h1 className="font-display mt-3 text-4xl font-semibold text-ink sm:text-5xl">
         Neuroscience, examined carefully.
       </h1>
-      <p className="mt-8 text-xl leading-relaxed text-ink">
+      <p className="mt-6 text-lg leading-relaxed text-muted">
         The Cortex Letter is an independent publication that translates peer-reviewed
         neuroscience into writing anyone curious about the brain can follow, without
         flattening the nuance that makes the research worth reading in the first place.
       </p>
-      <p className="mt-5 text-lg leading-relaxed text-muted">
+      <p className="mt-4 text-lg leading-relaxed text-muted">
         We started this because most brain science coverage lands in one of two places: dense
         journal language written for other specialists, or headlines that oversell a single small
         study. We wanted the middle: real findings, explained well.
