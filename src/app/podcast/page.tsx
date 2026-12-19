@@ -17,8 +17,8 @@ export default async function PodcastPage() {
           Conversations with the people doing the research.
         </h1>
         <p className="mt-5 max-w-xl text-lg leading-relaxed text-muted">
-          Long-form conversations with neurologists, psychiatrists, researchers, and clinicians —
-          the people behind the findings we write about.
+          Long-form conversations with neurologists, psychiatrists, researchers, and clinicians.
+          The people behind the findings we write about.
         </p>
         <Waveform className="mt-8 h-8 w-40" animated />
       </section>

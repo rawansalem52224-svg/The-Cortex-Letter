@@ -20,8 +20,7 @@ export default async function Home() {
           Dispatches from the frontier of the mind.
         </h1>
         <p className="mt-6 max-w-xl text-lg leading-relaxed text-muted">
-          Peer-reviewed findings on memory, sleep, perception, and emotion — read carefully,
-          explained plainly, and never oversold.
+          Peer-reviewed findings on memory, sleep, perception, and emotion.
         </p>
         <div className="mt-8 flex flex-wrap items-center gap-4">
           <Link
@@ -104,8 +103,7 @@ export default async function Home() {
                 One clear finding in your inbox, every week.
               </h2>
               <p className="mt-3 max-w-md text-muted">
-                No hype, no oversimplified headlines — just the research and what it actually
-                shows.
+                Just the research and what it actually shows.
               </p>
             </div>
             <div className="lg:max-w-md lg:justify-self-end lg:w-full">

@@ -9,8 +9,7 @@ export function Footer() {
           <div>
             <div className="font-display text-lg font-semibold text-ink">The Cortex Letter</div>
             <p className="mt-3 max-w-xs text-sm leading-relaxed text-muted">
-              Dispatches from the frontier of the mind — peer-reviewed neuroscience, translated
-              for the curious.
+              Dispatches from the frontier of the mind.
             </p>
           </div>
 
