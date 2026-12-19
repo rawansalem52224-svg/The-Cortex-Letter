@@ -8,9 +8,6 @@ export function Footer() {
         <div className="grid gap-10 sm:grid-cols-3">
           <div>
             <div className="font-display text-lg font-semibold text-ink">The Cortex Letter</div>
-            <p className="mt-3 max-w-xs text-sm leading-relaxed text-muted">
-              Dispatches from the frontier of the mind.
-            </p>
           </div>
 
           <div>

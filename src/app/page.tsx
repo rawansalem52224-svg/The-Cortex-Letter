@@ -19,9 +19,6 @@ export default async function Home() {
         <h1 className="font-display mt-5 max-w-3xl text-5xl font-semibold leading-[1.05] tracking-tight text-ink sm:text-6xl lg:text-7xl">
           Dispatches from the frontier of the mind.
         </h1>
-        <p className="mt-6 max-w-xl text-lg leading-relaxed text-muted">
-          Peer-reviewed findings on memory, sleep, perception, and emotion.
-        </p>
         <div className="mt-8 flex flex-wrap items-center gap-4">
           <Link
             href="/articles"
@@ -102,9 +99,6 @@ export default async function Home() {
               <h2 className="font-display mt-3 text-3xl font-semibold leading-tight text-ink">
                 One clear finding in your inbox, every week.
               </h2>
-              <p className="mt-3 max-w-md text-muted">
-                Just the research and what it actually shows.
-              </p>
             </div>
             <div className="lg:max-w-md lg:justify-self-end lg:w-full">
               <NewsletterForm />
