@@ -372,6 +372,34 @@ create trigger post_highlights_set_updated_at
   for each row execute procedure public.set_updated_at();
 
 -- ─────────────────────────────────────────────────────────────
+-- Security: stop people from making themselves admin.
+-- The "Users can update their own profile" policy lets a signed-in user
+-- edit their own row, which on its own would include the role column.
+-- This trigger blocks any role change unless an admin makes it.
+-- (The SQL Editor runs with no signed-in user, so the "make yourself an
+-- admin" step below still works.) Safe to run more than once.
+-- ─────────────────────────────────────────────────────────────
+create or replace function public.protect_profile_role()
+returns trigger
+language plpgsql
+security definer set search_path = public
+as $$
+begin
+  if new.role is distinct from old.role
+     and auth.uid() is not null
+     and not exists (select 1 from public.profiles p where p.id = auth.uid() and p.role = 'admin') then
+    raise exception 'Only an admin can change roles';
+  end if;
+  return new;
+end;
+$$;
+
+drop trigger if exists profiles_protect_role on public.profiles;
+create trigger profiles_protect_role
+  before update on public.profiles
+  for each row execute procedure public.protect_profile_role();
+
+-- ─────────────────────────────────────────────────────────────
 -- Make yourself an admin after your first signup:
 --
 --   update public.profiles set role = 'admin' where id =
